@@ -1,0 +1,128 @@
+/* HEADER */
+.logo{
+    margin: 0;
+    background-color: black;
+    width: 98vw;
+    height: 80px;
+    border-radius: 6px;
+    border: 1px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    z-index: 2;
+    padding: 10px; 
+    margin-right: 20px;
+    font-size: small;
+    
+}
+
+img{
+    width: 120px;
+    height: 50px;
+    border: 2px;
+    
+   
+    
+}
+a{
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    
+}
+button{
+background:white;
+color: black;
+cursor: pointer;
+border: none;
+border-radius: 3px;
+height: 30px;
+width: 100px;
+
+
+
+
+}
+
+/* SECTION */
+.container img{
+width: 90vw;
+height: 60vh;
+margin: 120px 80px;
+top: 90px;
+}
+
+.figcaption1{
+    position: relative;
+    font-size: 70px;
+    font-weight: bold;
+    clear: both;
+    bottom: 350px;
+    left: 80px;
+    color: white;
+    
+    
+}
+.figcaption2{
+    position: relative;
+    color: white;
+    font-size: medium;
+    clear: both;
+    bottom: 350px;
+    left: 80px;
+}
+/* ARTICLE*/
+p{
+    margin-left:  1%; 
+    font: size 50%;
+    font-weight: 100;
+    color: #424242;
+    word-spacing: 2%;
+    /* line-height: 2; */
+}
+span p{
+   color: #4e104e;
+   margin: 40px;
+   top: 40%;
+    
+}
+
+h2{
+    font-size: 30px;
+    font-weight: 800;
+    margin-left: 1%;
+}
+h2 span{
+     color:#5f075f ;
+
+}
+.nav-container {
+    margin-left: 3%;
+}
+.nav-container img{
+    position: relative;
+    float: right;
+    width: 30rem;
+    height: 35rem;
+}
+.gray{
+    color: #808080;
+}
+.purple{
+    color:#3b113b ;
+}
+
+/* FOOTER */
+.footer {
+   background-color: black;
+   border-bottom-left-radius: 6px;
+   height: 3rem;
+
+    
+}
+.footer p{
+    color: white;
+    text-align: center;
+    font-size: smaller;
+}
