@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEBSITE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<style>
+    body{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+/* HEADER */
+    .header {
+    background-color: #0A2A47; /* dark blue */
+    color: #fff;
+    padding: 8px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.header .left-info span {
+    margin-right: 25px;
+}
+
+.header i {
+    margin-right: 6px;
+}
+
+.header .right-info a {
+    color: #fff;
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+.header .right-info a:hover {
+    color: #FFD700; 
+}
+
+.login {
+    margin-left: 15px;
+}
+
+.register {
+    color: #FFD700; 
+}
+
+/* NAVIGATION BAR */
+.nav-bar{
+    background-color: white;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 8px 50px;
+   border: 1px solid white;
+  
+}
+
+.nav-bar a{
+    text-decoration: none;
+    color: #0A2A47;
+    font-size:15px;
+}
+a span{
+    color: #FFD700;
+}
+/* strong{
+    color:grey;
+    background-color: transparent;
+} */
+
+/* HERO */
+.hero-page img{
+    width: 100vw;
+    height: 70vh;
+   position: absolute;
+}
+
+.hero-text{
+    color: black;
+    position: relative;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    top: 90px;
+    left: 200px;
+    line-height: 1;
+
+}
+.hero-text p{
+    position: relative;
+    color: white;
+    bottom: 10px;
+    font-size: 15px;
+    font-weight: 300;
+    
+
+}
+
+.btn{
+    background-color: #FFD700;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 3px;
+    border: none;
+    box-shadow: rgb(0, 0, 0, 0.2);
+}
+.btm-box{
+    background-color: #0A2A47;
+    width: 40vw;
+    position: relative;
+    height: 25vh;
+   top: 130px;
+   left: 200px;
+}
+
+.btm-box p{
+    color: white;
+    font-size: 20px;
+    padding: 35px 10px;
+}
+
+.card-container{
+position: relative;
+display: flex;
+gap: 20px;
+left: 350px;
+bottom: 90%;
+
+}
+.card{
+    /* padding: 10px 15px; */
+     width: 130px;
+    height: 100px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+.card .icon {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+.green{
+background-color: #7ac943;
+}
+.red{
+    background-color: #ff6f69;
+}
+</style>
+<body>
+        <!-- HEADER -->
+<div class="header">
+    <div class="left-info">
+        <span><i class="solid-message">&#x1F4E7;</i> info@yourmail.com</span>
+        <span><i class="solid-phone">&#x1F4DE;</i> +0123-456-5678</span>
+    </div>
+
+    <div class="right-info">
+        <span>Follow Us:</span>
+        <a href="#" class="login">Login</a> /
+        <a href="#" class="register">Register</a>
+    </div>
+</div>
+
+
+ <!-- NAVIGATION BAR -->
+  <div class="nav-bar">
+     <img src="../img/edubinlogo.png"  alt="logo">
+        <a href="#"><span>HOME</span></a>
+        <a href="#">PAGES</a>
+        <a href="#">COURSES</a>
+        <a href="#">EVENTS</a>
+        <a href="#">TEACHERS</a>
+        <a href="#">BLOG</a>
+        <a href="#">SHOP</a>
+        <a href="#">CONTACT</a>
+        <strong>&#128269;</strong>
+  </div>
+
+  <!-- HERO -->
+       <div class="hero-page">
+        <img src="https://img.freepik.com/premium-photo/successful-indian-female-student-with-group-college-students-classroom-university_466689-95593.jpg?w=2000">
+    </div>
+
+    <div class="hero-text">
+        <h2>Choose the right <br> theme for education</h2>
+        <p>Donec vitae sapien ut libearo venenatis faucibus. Nullam quis ante. Etiam sit amet <br> orci eget
+        eros faucibus tincidunt Sed fringilla mauri amet nibh.</p>
+
+        <button class="btn">Read more</button>
+        <button class="btn">Upgrade</button>
+    </div>
+
+    <div class="btm-box">
+        <p>Best platform <br>to learn <br>everything</p>
+    </div>
+       <div class="card-container">
+    <div class="card blue">
+        <div class="icon">🌐</div>
+        <p>Language</p>
+    </div>
+    <div class="card green">
+        <div class="icon">📈</div>
+        <p>Business</p>
+    </div>
+
+     <div class="card red">
+        <div class="icon">📘</div>
+        <p>Literature</p>
+    </div>
+
+            
+</div>
+</div>
+
+</body>
+</html>
